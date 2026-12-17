@@ -25,6 +25,7 @@
         .desktopImage {
             max-height: 100%;
             max-width: 100%;
+            height: auto;
             transition: 0.25s;
 
             @media (max-width: 800px) {
@@ -36,6 +37,7 @@
             display: none;
             max-height: 100%;
             max-width: 100%;
+            height: auto;
             transition: 0.25s;
 
             @media (max-width: 800px) {

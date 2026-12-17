@@ -1,8 +1,7 @@
-version: '3.8'
-
 networks:
   hosting_network:
     external: true
+
 
 services:
   portfolio_frontend:

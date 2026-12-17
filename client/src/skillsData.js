@@ -1,58 +1,87 @@
 import github from "./assets/github.svg"
 import docker from "./assets/docker.svg"
 import git from "./assets/git.svg"
-import firebase from "./assets/firebase.svg"
-import html5 from "./assets/html5.svg"
 import javascript from "./assets/javascript.svg"
-import jquery from "./assets/jquery.svg"
 import reactjs from "./assets/react.svg"
-import css3 from "./assets/css3.svg"
-
+import typescript from "./assets/typescript.svg"
+import reactnative from "./assets/reactnative.svg"
+import nodejs from "./assets/nodejs.svg"
+import dotnet from "./assets/dotnet.svg"
+import postgresql from "./assets/postgresql.svg"
+import supabase from "./assets/supabase.svg"
+import openai from "./assets/openai.svg"
+import claude from "./assets/claude.svg"
+import gemini from "./assets/gemini.svg"
 
 export const skillsData = [
-    {   
+    {
         id: 1,
-        skillName: "ReactJS",
-        skillLogo: reactjs        
+        skillName: "TypeScript",
+        skillLogo: typescript
     },
     {
         id: 2,
-        skillName: "HTML5",
-        skillLogo: html5
-    },
-    {
-        id: 3,
-        skillName: "CSS3",
-        skillLogo: css3
-    },
-    {
-        id: 4,
-        skillName: "Javascript",
+        skillName: "JavaScript",
         skillLogo: javascript
     },
     {
+        id: 3,
+        skillName: "React",
+        skillLogo: reactjs
+    },
+    {
+        id: 4,
+        skillName: "React Native",
+        skillLogo: reactnative
+    },
+    {
         id: 5,
-        skillName: "jQuery",
-        skillLogo: jquery
+        skillName: "Node.js",
+        skillLogo: nodejs
     },
     {
         id: 6,
-        skillName: "Firebase",
-        skillLogo: firebase
+        skillName: "C# / .NET",
+        skillLogo: dotnet
     },
     {
         id: 7,
-        skillName: "Git",
-        skillLogo: git
+        skillName: "PostgreSQL",
+        skillLogo: postgresql
     },
     {
         id: 8,
-        skillName: "Github",
-        skillLogo: github
+        skillName: "Supabase",
+        skillLogo: supabase
     },
     {
         id: 9,
         skillName: "Docker",
         skillLogo: docker
+    },
+    {
+        id: 10,
+        skillName: "Git",
+        skillLogo: git
+    },
+    {
+        id: 11,
+        skillName: "GitHub",
+        skillLogo: github
+    },
+    {
+        id: 12,
+        skillName: "OpenAI",
+        skillLogo: openai
+    },
+    {
+        id: 13,
+        skillName: "Claude",
+        skillLogo: claude
+    },
+    {
+        id: 14,
+        skillName: "Gemini",
+        skillLogo: gemini
     },
 ]

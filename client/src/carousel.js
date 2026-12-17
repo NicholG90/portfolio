@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { projectsData } from './projectsData';
 import Projects from './projects';
 import styles from './carousel.module.scss'
@@ -7,6 +7,21 @@ import styles from './carousel.module.scss'
 function Carousel () {
     const [current, setCurrent] = useState(0);
     const length = projectsData.length;
+    const preloadedImages = useRef([]);
+
+    // Preload every project image so switching slides doesn't wait on the network.
+    useEffect(() => {
+        preloadedImages.current = projectsData.flatMap((project) =>
+            [project.projectDesktopImage, project.projectMobileImage].map((src) => {
+                const image = new Image();
+                image.src = src;
+                if (typeof image.decode === 'function') {
+                    image.decode().catch(() => {});
+                }
+                return image;
+            })
+        );
+    }, []);
 
     const nextSlide = () => {
         setCurrent(current === length - 1 ? 0 : current + 1);
@@ -40,4 +55,3 @@ function Carousel () {
 export default Carousel;
 
 // Carousel Inspiration came from: https://www.youtube.com/watch?v=l1MYfu5YWHc & https://github.com/briancodex/react-image-slider-carousel
-

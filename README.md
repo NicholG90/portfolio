@@ -5,11 +5,10 @@ My Portfolio
 
 Some additional features:
 * Displays my projects
-* Includes Contact form
+* Includes contact links
 * Responsive with hamburger menu
 
 Built with:
 * React
-* NodeJS & Nodemailer Contact Form
-* HTML
-* CSS
+* JavaScript
+* SCSS

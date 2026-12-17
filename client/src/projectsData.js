@@ -1,73 +1,89 @@
-import jldesign from "./assets/screenshots/jldesign.png";
-import cocktail from "./assets/screenshots/cocktail.png";
-import recipe from "./assets/screenshots/recipe.png";
-import bikesharefinder from "./assets/screenshots/bikesharefinder.png";
-import votingbooth from "./assets/screenshots/votingbooth.png";
-import jldesignmobile from "./assets/screenshots/jldesignmobile.png";
-import cocktailmobile from "./assets/screenshots/cocktailmobile.png";
-import recipemobile from "./assets/screenshots/recipemobile.png";
-import bikesharefindermobile from "./assets/screenshots/bikesharefindermobile.png";
-import votingboothmobile from "./assets/screenshots/votingboothmobile.png";
-
+import trofie from "./assets/screenshots/trofie.webp";
+import cocktail from "./assets/screenshots/cocktail.webp";
+import recipe from "./assets/screenshots/recipe.webp";
+import bikesharefinder from "./assets/screenshots/bikesharefinder.webp";
+import votingbooth from "./assets/screenshots/votingbooth.webp";
+import trofiemobile from "./assets/screenshots/trofiemobile.webp";
+import cocktailmobile from "./assets/screenshots/cocktailmobile.webp";
+import recipemobile from "./assets/screenshots/recipemobile.webp";
+import bikesharefindermobile from "./assets/screenshots/bikesharefindermobile.webp";
+import votingboothmobile from "./assets/screenshots/votingboothmobile.webp";
 
 export const projectsData = [
     {
         id: 1,
-        projectName: "JL Design Architecture Portfolio",
-        projectTech: ["ReactJS", "NodeMailer", "HTML5", "CSS3"],
-        projectDescription: "I worked with an architectural firm in South Western Ontario to build a portfolio website that puts their designs front and centre. Built in React and using NodeJS with Nodemailer for the backend contact form.",
-        projectLiveLink: "http://jldesign.gourlay.me",
-        projectGithubLink: "https://github.com/NicholG90/JLDesign",
-        projectDesktopImage: jldesign,
-        projectMobileImage: jldesignmobile,
-        projectID: "jldesign"
-
+        projectName: "Trofie",
+        projectTech: ["React Native", "Expo", "TypeScript", "Supabase", "Cloudflare Workers", "Gemini"],
+        projectDescription: "An award-show prediction app for iOS, Android and web with leagues, chat, live scoring and season recaps. I founded and solo-built Trofie, shipping 19 releases to 1,000+ users on a Supabase/PostgreSQL backend, with an AI prediction worker running on Cloudflare Workers and Google Gemini.",
+        projectLiveLink: "https://trofieapp.com",
+        projectGithubLink: "https://apps.apple.com/ca/app/trofie/id6473964229",
+        projectGithubLabel: "App Store",
+        projectDesktopImage: trofie,
+        projectMobileImage: trofiemobile,
+        projectDesktopWidth: 1600,
+        projectDesktopHeight: 823,
+        projectMobileWidth: 800,
+        projectMobileHeight: 1510,
+        projectID: "trofie"
     },
     {
         id: 2,
         projectName: "Cocktail Shaker",
-        projectTech: ["ReactJS", "Firebase", "HTML5", "CSS3", "API"],
-        projectDescription: "A Cocktail App that allows the user to search for specific cocktails, find cocktails based on the ingredients and even choose a random cocktail. Designed and styled to harken back to 80s Synthwave. Written in React with a Firebase database backend and OAuth for users to save their favourite cocktails.",
-        projectLiveLink: "http://cocktails.gourlay.me",
+        projectTech: ["React", "Firebase", "HTML5", "CSS3", "API"],
+        projectDescription: "A cocktail app that lets you search for specific cocktails, find drinks based on the ingredients you have and pick a random one. Styled with an 80s synthwave aesthetic, it's built in React with a Firebase backend and OAuth so users can save their favourites.",
+        projectLiveLink: "https://cocktails.gourlay.me",
         projectGithubLink: "https://github.com/NicholG90/CocktailApp",
         projectDesktopImage: cocktail,
         projectMobileImage: cocktailmobile,
+        projectDesktopWidth: 1600,
+        projectDesktopHeight: 822,
+        projectMobileWidth: 800,
+        projectMobileHeight: 1510,
         projectID: "cocktail"
     },
     {
         id: 3,
         projectName: "Recipe App",
         projectTech: ["HTML5", "CSS3", "API", "Vanilla JS", "Pair Programming"],
-        projectDescription: "A recipe generator built in Vanilla JS. It allows the user to select a preferred cuisine, diet or to search and returns a relevent recipe. The results includes an animated recipe card with ingredients on the back and instructions.",
+        projectDescription: "A recipe generator built in vanilla JavaScript. Pick a preferred cuisine or diet, or search, and it returns a relevant recipe as an animated card with ingredients on the back and instructions.",
         projectLiveLink: "https://recipe-generator-nick-paridhi.netlify.app/",
         projectGithubLink: "https://github.com/recipeGeneratorNickParidhi/recipeGenerator",
         projectDesktopImage: recipe,
         projectMobileImage: recipemobile,
+        projectDesktopWidth: 1600,
+        projectDesktopHeight: 822,
+        projectMobileWidth: 800,
+        projectMobileHeight: 1510,
         projectID: "recipe"
-
     },
     {
         id: 4,
         projectName: "Bike Share Finder",
-        projectTech: ["ReactJS", "Firebase", "HTML5", "CSS3", "API"],
-        projectDescription: "A ReactJS application that allows a user to find bike share stations around the globe. Geolocation can be given by the user to route to their selected station. Uses Firebase to allow users to save their favourite stations.",
+        projectTech: ["React", "Firebase", "HTML5", "CSS3", "API"],
+        projectDescription: "A React application for finding bike share stations around the globe. Share your location to route to a selected station, and save favourite stations with Firebase.",
         projectLiveLink: "https://bikesharefinder-prod.nickgourlay.com/",
         projectGithubLink: "https://github.com/NicholG90/bikeShareFinder",
         projectDesktopImage: bikesharefinder,
         projectMobileImage: bikesharefindermobile,
+        projectDesktopWidth: 1600,
+        projectDesktopHeight: 822,
+        projectMobileWidth: 800,
+        projectMobileHeight: 1510,
         projectID: "bikesharefinder"
-
     },
     {
         id: 5,
         projectName: "Anonymous Voting Booth",
-        projectTech: ["ReactJS", "Firebase", "HTML5", "CSS3", "Group Programming"],
-        projectDescription: "A ReactJS group project. Allows users to create polls with 2 to 4 set answers that can be voted on anonymously. Polls can be saved by the creator and will show results in beautiful chartJS graphs.",
+        projectTech: ["React", "Firebase", "HTML5", "CSS3", "Chart.js", "Group Programming"],
+        projectDescription: "A React group project that lets users create polls with two to four answers and vote anonymously. Polls can be saved by the creator, with results shown in Chart.js graphs.",
         projectLiveLink: "https://voting-booth-production.netlify.app/",
         projectGithubLink: "https://github.com/VotingBooth/votingBooth",
         projectDesktopImage: votingbooth,
         projectMobileImage: votingboothmobile,
+        projectDesktopWidth: 1600,
+        projectDesktopHeight: 822,
+        projectMobileWidth: 800,
+        projectMobileHeight: 1510,
         projectID: "votingbooth"
-
     },
 ];
