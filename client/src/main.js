@@ -1,7 +1,7 @@
 import React from "react";
 import About from "./about";
 import Skills from "./skills";
-import ContactForm from "./contact";
+import Contact from "./contact";
 import styles from './main.module.scss';
 import AboutMe from './aboutme';
 import Heading from "./heading";
@@ -32,8 +32,8 @@ function Main() {
                 </div>
             </Fade>
             <Fade bottom>
-                <ContactForm />
-                <footer className={styles.footer}>Nick Gourlay ©2022</footer>
+                <Contact />
+                <footer className={styles.footer}>Nick Gourlay ©{new Date().getFullYear()}</footer>
             </Fade>
 
         </div>
