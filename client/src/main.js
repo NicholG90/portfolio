@@ -5,7 +5,7 @@ import Contact from "./contact";
 import styles from './main.module.scss';
 import AboutMe from './aboutme';
 import Heading from "./heading";
-import Carousel from "./carousel";
+import Projects from "./projects";
 import { Fade } from "react-awesome-reveal";
 
 
@@ -27,7 +27,7 @@ function Main() {
                 </div>
                 <div className={styles.projectsFull}>
                     <div className="wrapper">
-                        <Carousel />
+                        <Projects />
                     </div>
                 </div>
             </Fade>

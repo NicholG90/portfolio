@@ -1,64 +1,48 @@
-import { React, useState } from 'react';
-import styles from './projects.module.scss';
+import React from "react";
+import styles from "./projects.module.scss";
+import { projectsData } from "./projectsData";
 
-function Projects(
-    { projectName,
-        projectTech,
-        projectDescription,
-        projectLiveLink,
-        projectGithubLink,
-        projectGithubLabel,
-        projectDesktopImage,
-        projectMobileImage,
-        projectDesktopWidth,
-        projectDesktopHeight,
-        projectMobileWidth,
-        projectMobileHeight,
-        projectID }) {
-
-    const [visible, setVisible] = useState(false);
-
-    const handleClick = () => {
-        setVisible(!visible);
-    };
-
-
+function Projects() {
     return (
-        <div className={styles.projectSection}>
-            <div className={styles.project}>
-                <img
-                    src={projectDesktopImage}
-                    alt={`A desktop screenshot of my project titled ${projectName}`}
-                    className={styles.desktopImage}
-                    width={projectDesktopWidth}
-                    height={projectDesktopHeight}
-                />
-                <img
-                    src={projectMobileImage}
-                    alt={`A mobile screenshot of my project titled ${projectName}`}
-                    className={styles.mobileImage}
-                    width={projectMobileWidth}
-                    height={projectMobileHeight}
-                />
-                <div when={visible}>
-                    <div className={`${styles.content} ${visible ? styles.contentVisible : ''}`}>
-                        <h2>{projectName}</h2>
+        <div className={styles.projectsGrid}>
+            {projectsData.map((project) => (
+                <article className={styles.projectCard} key={project.id}>
+                    <div className={styles.imageWrap}>
+                        <img
+                            src={project.projectImage}
+                            alt={project.projectImageAlt}
+                            className={styles.projectImage}
+                            width={project.projectImageWidth}
+                            height={project.projectImageHeight}
+                            decoding="async"
+                        />
+                    </div>
+                    <div className={styles.projectContent}>
+                        <p className={styles.projectRole}>{project.projectRole}</p>
+                        <h3 className={styles.projectTitle}>{project.projectName}</h3>
                         <ul className={styles.techList}>
-                            {projectTech.map((data, index) => {
-                                return <li className={styles.techItem} key={index}><p>{data}</p></li>;
-                            })}
+                            {project.projectTech.map((tech) => (
+                                <li className={styles.techItem} key={tech}>{tech}</li>
+                            ))}
                         </ul>
-                        <p className={styles.projectParagraph}>{projectDescription}</p>
-                        <div className={styles.projectButtons}>
-                            <button className={styles.linkButton}><a href={projectLiveLink} target="_blank" rel="noopener noreferrer">Live Project</a></button>
-                            <button className={styles.linkButton}><a href={projectGithubLink} target="_blank" rel="noopener noreferrer">{projectGithubLabel || "Github Link"}</a></button>
+                        <p className={styles.projectDescription}>{project.projectDescription}</p>
+                        <div className={styles.projectLinks}>
+                            {project.projectLinks.map((link, index) => (
+                                <a
+                                    key={link.url}
+                                    href={link.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className={index === 0 ? styles.primaryLink : styles.secondaryLink}
+                                >
+                                    {link.label}
+                                </a>
+                            ))}
                         </div>
                     </div>
-                </div>
-            </div>
-            <button onClick={handleClick} className={styles.testButton}>{visible ? 'Hide' : 'Show'} Project Details</button>
+                </article>
+            ))}
         </div>
-
     );
 }
 
