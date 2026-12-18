@@ -22,7 +22,7 @@ export const projectsData = [
         projectName: "Reel Time",
         projectRole: "Solo Developer",
         projectTech: ["React Native TV", "Expo", "TypeScript", "Plex & Jellyfin", "Cloudflare Workers"],
-        projectDescription: "A movie-night party game for Apple TV and Google TV. Pick a film from your Plex or Jellyfin library, name a time, and guess the film from the frozen frame. Players join from their phones with a QR code — no app required. No accounts, no ads and no tracking.",
+        projectDescription: "A movie-night party game for Apple TV and Google TV. Pick a film from your Plex or Jellyfin library, name a time, and guess the film from the frozen frame. Players join from their phones with a QR code, so no app is required. No accounts, no ads and no tracking.",
         projectImage: reeltime,
         projectImageAlt: "Reel Time movie frame game",
         projectImageWidth: 1600,
