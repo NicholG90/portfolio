@@ -9,9 +9,9 @@ import nodejs from "./assets/nodejs.svg"
 import dotnet from "./assets/dotnet.svg"
 import postgresql from "./assets/postgresql.svg"
 import supabase from "./assets/supabase.svg"
-import openai from "./assets/openai.svg"
-import claude from "./assets/claude.svg"
-import gemini from "./assets/gemini.svg"
+import llmApi from "./assets/llm-api.svg"
+import agenticWorkflows from "./assets/agentic-workflows.svg"
+import toolCalling from "./assets/tool-calling.svg"
 
 export const skillsData = [
     {
@@ -71,17 +71,17 @@ export const skillsData = [
     },
     {
         id: 12,
-        skillName: "OpenAI",
-        skillLogo: openai
+        skillName: "LLM APIs",
+        skillLogo: llmApi
     },
     {
         id: 13,
-        skillName: "Claude",
-        skillLogo: claude
+        skillName: "Agentic Workflows",
+        skillLogo: agenticWorkflows
     },
     {
         id: 14,
-        skillName: "Gemini",
-        skillLogo: gemini
+        skillName: "Tool Calling",
+        skillLogo: toolCalling
     },
 ]

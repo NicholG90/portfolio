@@ -15,7 +15,7 @@ function AboutMe() {
                 <Heading title="about me" id="aboutmesection" />
                 <div className={styles.aboutMePara}>
                     <p>
-                    I'm a Full Stack Software Developer with 4+ years of experience building production SaaS, web and mobile products. I work mainly in TypeScript/Node.js and C#/.NET, with a focus on architecture, APIs, relational data, testing and reliable delivery. I also build production AI features and use agentic AI workflows, including Claude Code and Codex, in my day-to-day development.
+                    I'm a Full Stack Software Developer with 4+ years of experience building production SaaS, web and mobile products. I work mainly in TypeScript/Node.js and C#/.NET, with a focus on architecture, APIs, relational data, testing and reliable delivery. I also build production AI features and work day-to-day with LLM APIs, tool calling and agentic workflows.
                     </p>
                     <p>
                     I founded and solo-built Trofie, an award-show prediction app with 1,000+ users across iOS, Android and web. Before moving into software, I spent several years in operations, including as Director of Operations at Orchard Labs, and graduated from the University of Toronto with a BA. At U of T I was President of the Woodsworth College Students' Association and received the Gordon Cressy Student Leadership Award.
