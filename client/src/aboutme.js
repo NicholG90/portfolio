@@ -24,7 +24,7 @@ function AboutMe() {
                     I run a multi-machine self-hosted homelab and manage the Oracle VPS that serves this site. I build, deploy and operate the stack myself using Docker and Docker Compose, reverse proxies, backups, monitoring and Tailscale for secure remote access, with Home Assistant for home automation. It's hands-on DevOps end to end — containers, networking, deployments and recovery.
                     </p>
                     <p>
-                    Away from the keyboard, I'm a keen runner, cyclist and triathlete — I've completed the Toronto Marathon and the Muskoka Half Ironman — and I'm working my way through Scotland's Munros. I'm also a regular at the cinema and a big film fan. Originally from Canada, I now live in Edinburgh.
+                    Away from the keyboard, I'm a keen runner, cyclist and triathlete — I've completed the Toronto Marathon and the Muskoka Half Ironman — and I'm working my way through Scotland's Munros. I'm also a regular at the cinema and a big film fan. After several years in Toronto, I now live in Edinburgh.
                     </p>
                 </div>
             </div>
